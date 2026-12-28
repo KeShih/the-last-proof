@@ -4,7 +4,7 @@ Three results, formalized in Lean 4, and a byproduct.
 
 1. **[A Proof of Jerrum's Conjecture](https://github.com/KeShih/proper-coloring-rapid-mixing)**
 
-   Single-site dynamics on proper $q$-colorings mix in polynomial time whenever $q \ge \Delta + 2$.
+   Single-site dynamics on proper $q$-colorings mix in polynomial time whenever $q \ge \Delta + 2$. And many more.
 
 2. **[Minimum Submodular *k*-Partition](https://github.com/KeShih/submodular-k-partition)**
 

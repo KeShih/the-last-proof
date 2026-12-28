@@ -14,6 +14,6 @@ Three results, formalized in Lean 4, and a byproduct.
 
    Deterministic approximate counting at the tree uniqueness threshold, for every fixed maximum degree $\Delta \ge 3$.
 
-**Byproduct.** [The Ising Model All in One](https://hexagonmath.org/2612.06108v1), Ke Shi and Shuai Shao, 2026.
+**Byproduct.** [The Ising Model All in One](https://hexagonmath.org/2612.06108v1).
 
 Each repository states exactly what is verified in Lean.
